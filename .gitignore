@@ -1,0 +1,54 @@
+# Service Monitor Bot - Gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# PyInstaller
+*.spec.bak
+*.manifest
+*.spec.log
+
+# Bot Data (IMPORTANTE!)
+*.pkl
+*.db
+*.db-journal
+*.lock
+encryption.key
+encryption_backup.json
+local_backup/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets (CRITICO!)
+config_local.py
+.env
+secrets.json
+
+# Test
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docs
+docs/_build/
