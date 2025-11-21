@@ -172,8 +172,8 @@ Rich Telegram interface:
 ### Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/multi-server-monitor-bot.git
-cd multi-server-monitor-bot
+git clone https://github.com/LucaTomei/telegram-ha-monitor.git
+cd telegram-ha-monitor
 ```
 
 ### Step 2: Install Dependencies
@@ -512,7 +512,7 @@ await gist_logger._upload_to_gist()
 ## 📂 File Structure
 
 ```
-multi-server-monitor-bot/
+telegram-ha-monitor/
 ├── main.py                      # Main bot logic & HA manager
 ├── callback_handlers.py         # Telegram callback handlers
 ├── service_monitor_singleton.py # Service monitor singleton
@@ -645,9 +645,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/multi-server-monitor-bot/issues)
-- **Documentation**: [Wiki](https://github.com/yourusername/multi-server-monitor-bot/wiki)
-- **Telegram**: [@yourusername](https://t.me/yourusername)
+- **Issues**: [GitHub Issues](https://github.com/LucaTomei/telegram-ha-monitor/issues)
+- **Documentation**: [Wiki](https://github.com/LucaTomei/telegram-ha-monitor/wiki) - WIP
+- **Telegram**: [@LucaTomei](https://t.me/LucasMac)
 
 ---
 
